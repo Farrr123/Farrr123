@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Fady 👋
 
-<!--
-**Farrr123/Farrr123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Agriculture Student at Aswan University  
+🐍 Python Developer in Progress  
+⚙️ Interested in Python Automation and Data Tools
 
-Here are some ideas to get you started:
+I enjoy building practical Python applications that solve everyday problems and make tasks easier.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & Tools
+
+- Python
+- Tkinter
+- CSV Data Processing
+- Git & GitHub
+- Basic Automation
+
+## 🚀 Featured Projects
+
+### 📊 CSV Data Cleaner Pro
+A Python desktop application for cleaning and validating CSV files.
+
+[View Repository](https://github.com/Farrr123/CSV-Data-Cleaner-Pro)
+
+### 📁 Downloads Organizer
+A Python automation tool that organizes downloaded files based on their extensions.
+
+[View Repository](https://github.com/Farrr123/Downloads-Organizer)
+
+### 🔢 Extension Counter
+A small Python utility for counting file extensions.
+
+[View Repository](https://github.com/Farrr123/Extension-Counter)
+
+## 📚 Currently Learning
+
+- Advanced Python Practice
+- Command Line
+- Git & GitHub
+- Software Development
+
+## 🎯 My Goal
+
+To build useful software tools, improve my problem-solving skills, and grow as a Python developer.
